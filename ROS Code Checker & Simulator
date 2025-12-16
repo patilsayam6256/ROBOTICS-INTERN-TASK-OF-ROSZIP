@@ -1,0 +1,190 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/1cbfb7c375bf2befc6b6938cf8fcf25d/9964ea6d-f610-4425-83c8-77bef70aa2ed/0eb54730.html
+Subject: ROS Code Checker & Simulator
+Date: Tue, 16 Dec 2025 21:54:14 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--QRfnuyg9pR0iIoGpZqYbRxHO7ztIWHfmsWexS1ojkf----"
+
+
+------MultipartBoundary--QRfnuyg9pR0iIoGpZqYbRxHO7ztIWHfmsWexS1ojkf----
+Content-Type: text/html
+Content-ID: <frame-AE961B03C02F8C6AB1D9379715F1F441@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/1cbfb7c375bf2befc6b6938cf8fcf25d/9964ea6d-f610-4425-83c8-77bef70aa2ed/0eb54730.html
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-856bc985-ad82-4814-a675-ea96fcf40da7@mhtml.blink" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROS Code Checker &amp; Simulator</title>
+    
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 ROS Code Checker &amp; Simulator</h1>
+            <p>Upload, validate, and simulate your ROS robotic arm code</p>
+        </div>
+
+        <div class="content">
+            <!-- Left Section: Code Checker -->
+            <div class="section">
+                <h2>📋 Code Checker</h2>
+
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">📦</div>
+                    <p><strong>Click to upload or drag and drop</strong></p>
+                    <p style="font-size: 0.9em; color: #999;">ZIP file (ROS package)</p>
+                    <input type="file" id="fileInput" accept=".zip">
+                </div>
+
+                <div class="filename-display" id="filenameDisplay"></div>
+
+                <button class="btn btn-primary" id="checkBtn" disabled="">
+                    Check Code
+                </button>
+
+                <div class="error-message" id="errorMessage"></div>
+                <div class="success-message" id="successMessage"></div>
+
+                <div id="checkingSpinner" style="display: none;">
+                    <div class="spinner"></div>
+                    <p style="text-align: center; color: #667eea;">Checking code...</p>
+                </div>
+
+                <div id="checkReport" class="report-section">
+                    <div id="reportContent"></div>
+                    <div id="statusBadge"></div>
+                </div>
+            </div>
+
+            <!-- Right Section: Simulator -->
+            <div class="section">
+                <h2>🎮 Simulation Runner</h2>
+
+                <p style="color: #666; margin-bottom: 20px;">
+                    Run your validated ROS code in a 6-DOF robotic arm simulator
+                </p>
+
+                <button class="btn btn-primary" id="simulateBtn" disabled="">
+                    ▶️ Run Simulation
+                </button>
+
+                <div id="simSpinner" style="display: none;">
+                    <div class="spinner"></div>
+                    <p style="text-align: center; color: #667eea;">Running simulation...</p>
+                </div>
+
+                <div id="simReport" class="report-section">
+                    <div id="simReportContent"></div>
+                    <div id="simStatusBadge"></div>
+                </div>
+
+                <div class="tab-buttons" id="tabButtons" style="display: none;">
+                    <button class="tab-btn active" data-tab="logs">Logs</button>
+                    <button class="tab-btn" data-tab="data">Joint Data</button>
+                </div>
+
+                <div id="logsContent" class="report-section"></div>
+                <div id="dataContent" class="report-section"></div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>ROS Code Checker v1.0 | Supports ROS and ROS2 packages | All files processed securely</p>
+        </div>
+    </div>
+
+    
+
+
+</body></html>
+------MultipartBoundary--QRfnuyg9pR0iIoGpZqYbRxHO7ztIWHfmsWexS1ojkf----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-856bc985-ad82-4814-a675-ea96fcf40da7@mhtml.blink
+
+@charset "utf-8";
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; }
+
+body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, rgb(102, 126, 234) 0%, rgb(118, 75, 162) 100%); min-height: 100vh; padding: 20px; }
+
+.container { max-width: 1200px; margin: 0px auto; background: white; border-radius: 10px; box-shadow: rgba(0, 0, 0, 0.2) 0px 10px 40px; overflow: hidden; }
+
+.header { background: linear-gradient(135deg, rgb(102, 126, 234) 0%, rgb(118, 75, 162) 100%); color: white; padding: 40px; text-align: center; }
+
+.header h1 { font-size: 2.5em; margin-bottom: 10px; }
+
+.header p { font-size: 1.1em; opacity: 0.9; }
+
+.content { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; padding: 40px; }
+
+@media (max-width: 768px) {
+  .content { grid-template-columns: 1fr; }
+}
+
+.section { border-radius: 8px; border: 2px solid rgb(224, 224, 224); padding: 25px; }
+
+.section h2 { color: rgb(102, 126, 234); margin-bottom: 20px; font-size: 1.5em; border-bottom: 2px solid rgb(102, 126, 234); padding-bottom: 10px; }
+
+.upload-area { border: 2px dashed rgb(102, 126, 234); border-radius: 8px; padding: 30px; text-align: center; cursor: pointer; transition: 0.3s; background: rgb(248, 249, 255); }
+
+.upload-area:hover { background: rgb(238, 240, 255); border-color: rgb(118, 75, 162); }
+
+.upload-area.dragover { background: rgb(232, 236, 255); border-color: rgb(118, 75, 162); }
+
+input[type="file"] { display: none; }
+
+.upload-icon { font-size: 3em; margin-bottom: 10px; }
+
+.btn { display: inline-block; padding: 12px 24px; border: none; border-radius: 5px; font-size: 1em; cursor: pointer; transition: 0.3s; font-weight: 600; }
+
+.btn-primary { background: linear-gradient(135deg, rgb(102, 126, 234) 0%, rgb(118, 75, 162) 100%); color: white; width: 100%; margin-top: 15px; }
+
+.btn-primary:hover { transform: translateY(-2px); box-shadow: rgba(102, 126, 234, 0.4) 0px 5px 15px; }
+
+.btn-primary:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+.btn-secondary { background: rgb(240, 240, 240); color: rgb(51, 51, 51); margin-top: 10px; }
+
+.btn-secondary:hover { background: rgb(224, 224, 224); }
+
+.report-section { background: rgb(245, 245, 245); padding: 15px; border-radius: 5px; margin-top: 20px; max-height: 400px; overflow-y: auto; font-family: "Courier New", monospace; font-size: 0.9em; line-height: 1.5; display: none; }
+
+.report-section.active { display: block; }
+
+.status-badge { display: inline-block; padding: 8px 16px; border-radius: 20px; font-weight: 600; margin-top: 10px; }
+
+.status-pass { background: rgb(212, 237, 218); color: rgb(21, 87, 36); }
+
+.status-fail { background: rgb(248, 215, 218); color: rgb(114, 28, 36); }
+
+.status-running { background: rgb(255, 243, 205); color: rgb(133, 100, 4); }
+
+.filename-display { color: rgb(102, 102, 102); font-size: 0.9em; margin-top: 10px; }
+
+.spinner { border-width: 4px; border-style: solid; border-color: rgb(102, 126, 234) rgb(243, 243, 243) rgb(243, 243, 243); border-image: initial; border-radius: 50%; width: 30px; height: 30px; animation: 1s linear 0s infinite normal none running spin; margin: 20px auto; }
+
+@keyframes spin { 
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.tab-buttons { display: flex; gap: 10px; margin-top: 15px; }
+
+.tab-btn { flex: 1 1 0%; padding: 10px; border: 1px solid rgb(221, 221, 221); background: white; cursor: pointer; border-radius: 5px; transition: 0.3s; }
+
+.tab-btn.active { background: rgb(102, 126, 234); color: white; border-color: rgb(102, 126, 234); }
+
+.error-message { background: rgb(248, 215, 218); color: rgb(114, 28, 36); padding: 12px; border-radius: 5px; margin-top: 10px; display: none; }
+
+.error-message.show { display: block; }
+
+.success-message { background: rgb(212, 237, 218); color: rgb(21, 87, 36); padding: 12px; border-radius: 5px; margin-top: 10px; display: none; }
+
+.success-message.show { display: block; }
+
+.footer { background: rgb(245, 245, 245); padding: 20px; text-align: center; color: rgb(102, 102, 102); font-size: 0.9em; }
+------MultipartBoundary--QRfnuyg9pR0iIoGpZqYbRxHO7ztIWHfmsWexS1ojkf------

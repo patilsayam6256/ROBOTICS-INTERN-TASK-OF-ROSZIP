@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>faulty_pick_and_place</name>
+  <version>0.1.0</version>
+  <description>A faulty pick and place ROS package with errors</description>
+
+  <maintainer email="robot@example.com">Robot Developer
+  <license>BSD</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>rospy</build_depend>
